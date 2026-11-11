@@ -1,8 +1,8 @@
 """Собирает сайт подбора мебели из data/mebel.json.
 
 Результат в docs/: index.html (визуализации), planirovki.html, podbor.html (общая страница
-подбора) и по странице на каждую комнату. Вариант выбирается один раз и переносится между
-страницами (параметр ?v= и localStorage). Запуск: python3 tools/build.py
+подбора) и по странице на каждую комнату. Выбран вариант «Белый».
+Запуск: python3 tools/build.py
 """
 import html
 import json
@@ -19,24 +19,22 @@ CSS =(ROOT / "tools" / "style.css").read_text(encoding="utf-8")
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
          '<link href="https://fonts.googleapis.com/css2?family=Onest:wght@500;600;700'
          '&family=Manrope:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">')
-VARIANTS = ("belyj", "shalfej")
-TITLE = {"belyj": "Белый", "shalfej": "Шалфей"}
-# (файл, подпись, вариант: all | belyj | shalfej)
+VARIANTS = ("belyj",)
+TITLE = {"belyj": "Белый"}
+# (файл, подпись, вариант: all | belyj)
 PLANS = [
     ("01", "Финал 2 — выбранная планировка", "all"),
     ("02", "План", "belyj"), ("03", "Решения", "belyj"),
-    ("04", "План", "shalfej"), ("05", "Решения", "shalfej"),
     ("06", "Палитра «Шалфей и олива»", "all"),
     ("07", "Декор, свет и текстиль", "all"),
-    ("08", "План с размерами", "all"),
+    ("08-obmery", "План с размерами · обмеры 03.11.2026", "all"),
+    ("10-rozetki", "Развёртки стен · розетки, выключатель и щиток", "all"),
     ("09", "Что замерить", "all"),
 ]
-# Визуализации: (файл в vizualizacii/render, подпись, вариант: all | belyj | shalfej)
+# Визуализации: (файл в vizualizacii/render, подпись, вариант: all | belyj)
 SHOTS = {
-    "kg1": [("belyj-1-vhod-okno.webp", "От входа на окно", "belyj"),
-            ("shalfej-1-vhod-okno.webp", "От входа на окно", "shalfej")],
-    "kg2": [("belyj-2-okno-tv.webp", "От окна на ТВ", "belyj"),
-            ("shalfej-2-okno-tv.webp", "От окна на ТВ", "shalfej")],
+    "kg1": [("belyj-1-vhod-okno.webp", "От входа на окно", "belyj")],
+    "kg2": [("belyj-2-okno-tv.webp", "От окна на ТВ", "belyj")],
     "sp1": [("spalnya-1-okno.webp", "Спальня: вид на окно и рабочее место", "all")],
     "sp2": [("spalnya-2-shkaf-dver.webp", "Спальня: шкаф-купе и дверь", "all")],
     "pr": [("prihozhaya.webp", "Прихожая от спальни к входной двери", "all")],
@@ -46,17 +44,10 @@ ROOM_SHOTS = {
     "prihozhaya": ["pr"], "kuhnya": ["kg1", "kg2"], "stolovaya": ["kg1"],
     "gostinaya": ["kg1", "kg2"], "spalnya": ["sp1", "sp2"], "rabochee-mesto": ["sp1"],
 }
-SWATCH = {"belyj": "#F4F3EF", "shalfej": "#8E9C8F"}
 
 EXTRA_CSS = """
 .topbar{position:sticky;top:0;z-index:5;margin:-32px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding:10px max(16px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1080px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px}
-.vsw{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.vsw .lbl{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600}
-.vsw button{font:inherit;font-size:14px;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid var(--line);background:var(--surface);color:var(--fg);cursor:pointer}
-.vsw button[aria-pressed="true"]{border-color:var(--accent);background:var(--chip);font-weight:600}
-.vsw button:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.sw{border:1px solid var(--line)}
 .opts{grid-column:1/-1;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
 .opts summary{cursor:pointer;font-size:13px;font-weight:600;color:var(--accent);list-style:none}
 .opts summary::-webkit-details-marker{display:none}
@@ -69,16 +60,6 @@ EXTRA_CSS = """
 .nav a{font-size:13.5px;text-decoration:none;color:var(--fg);padding:6px 12px;border-radius:999px;border:1px solid var(--line);background:var(--surface)}
 .nav a[aria-current="page"]{border-color:var(--accent);background:var(--chip);font-weight:600}
 .nav a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-html[data-v="belyj"] [data-only="shalfej"],html[data-v="shalfej"] [data-only="belyj"]{display:none!important}
-.vcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
-.vcard{font:inherit;text-align:left;color:var(--fg);display:flex;flex-direction:column;gap:8px;padding:18px;border-radius:14px;border:2px solid var(--line);background:var(--surface);cursor:pointer}
-.vcard[aria-pressed="true"]{border-color:var(--accent);background:var(--chip)}
-.vcard:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
-.vcard .vt{display:flex;align-items:center;gap:10px;font-family:var(--f-display);font-size:22px;font-weight:700}
-.vcard .vt i{width:22px;height:22px;border-radius:50%;border:1px solid var(--line);display:inline-block}
-.vcard .vd{color:var(--muted);font-size:14px}
-.vcard .vs{font-family:var(--f-mono);font-variant-numeric:tabular-nums;font-size:15px}
-@media (max-width:560px){.vcards{grid-template-columns:1fr}}
 .rooms{display:flex;flex-direction:column;border-top:1px solid var(--line)}
 .rooms a{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:16px;align-items:baseline;padding:14px 4px;border-bottom:1px solid var(--line);text-decoration:none;color:var(--fg)}
 .rooms a:hover .rn{color:var(--accent)}
@@ -147,27 +128,6 @@ html[data-v="belyj"] [data-only="shalfej"],html[data-v="shalfej"] [data-only="be
 .pager a:hover{border-color:var(--accent)}
 """
 
-# Выставляет вариант до отрисовки (без мигания) и переносит его по ссылкам.
-HEAD_JS = """<script>
-(function(){var d=document.documentElement,v=null;
-try{v=new URLSearchParams(location.search).get('v')}catch(e){}
-if(v!=='belyj'&&v!=='shalfej'){try{v=localStorage.getItem('variant')}catch(e){}}
-if(v!=='belyj'&&v!=='shalfej')v='belyj';
-d.setAttribute('data-v',v);})();
-</script>"""
-BODY_JS = """<script>
-(function(){var d=document.documentElement;
-function apply(v,save){
-  d.setAttribute('data-v',v);
-  if(save){try{localStorage.setItem('variant',v)}catch(e){}}
-  document.querySelectorAll('[data-pick]').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.pick===v))});
-  document.querySelectorAll('a[data-keep]').forEach(function(a){a.setAttribute('href',a.dataset.keep+'?v='+v)});
-  try{history.replaceState(null,'','?v='+v)}catch(e){}
-}
-document.querySelectorAll('[data-pick]').forEach(function(b){b.addEventListener('click',function(){apply(b.dataset.pick,true)})});
-apply(d.getAttribute('data-v'),false);
-})();
-</script>"""
 
 
 def rub(n):
@@ -187,8 +147,7 @@ def room_sum(room, v):
 
 
 def per_variant(fn):
-    """Один и тот же текст для каждого варианта; показывается только выбранный."""
-    return "".join(f'<span data-only="{v}">{fn(v)}</span>' for v in VARIANTS)
+    return fn("belyj")
 
 
 def only(i):
@@ -238,13 +197,6 @@ def photo(p):
     return f'<div class="photo"><img src="{p["photo"]}" alt="" loading="lazy"></div>'
 
 
-def switcher():
-    btns = "".join(
-        f'<button type="button" data-pick="{v}" aria-pressed="false">'
-        f'<span class="sw" style="background:{SWATCH[v]}"></span>{TITLE[v]}</button>' for v in VARIANTS)
-    return f'<div class="vsw"><span class="lbl">Вариант</span>{btns}</div>'
-
-
 def shots(keys, cols=2):
     figs = "".join(
         f'<figure class="shot"{"" if v == "all" else f" data-only=\"{v}\""}>'
@@ -270,9 +222,9 @@ def nav(current):
 def page(title, current, body):
     return ('<!doctype html>\n<html lang="ru" data-v="belyj">\n<head>\n<meta charset="utf-8">\n'
             '<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">\n'
-            f'<title>{title}</title>\n{HEAD_JS}\n{FONTS}\n<style>{CSS}{EXTRA_CSS}</style>\n</head>\n<body>\n'
-            f'<div class="topbar"><div class="topbar-in">{switcher()}{nav(current)}</div></div>\n'
-            f'<div class="wrap" style="margin-top:28px">{body}</div>\n{BODY_JS}\n</body>\n</html>\n')
+            f'<title>{title}</title>\n{FONTS}\n<style>{CSS}{EXTRA_CSS}</style>\n</head>\n<body>\n'
+            f'<div class="topbar"><div class="topbar-in">{nav(current)}</div></div>\n'
+            f'<div class="wrap" style="margin-top:28px">{body}</div>\n</body>\n</html>\n')
 
 
 def room_page(idx, room):
@@ -305,20 +257,14 @@ def room_page(idx, room):
 
 def index_page():
     totals = {v: sum(room_sum(r, v) for r in DATA["rooms"]) for v in VARIANTS}
-    cards = "".join(
-        f'<button type="button" class="vcard" data-pick="{v}" aria-pressed="false">'
-        f'<span class="vt"><i style="background:{SWATCH[v]}"></i>{TITLE[v]}</span>'
-        f'<span class="vd">{html.escape(DATA["variants"][v])}</span>'
-        f'<span class="vs">{rub(totals[v])}</span></button>' for v in VARIANTS)
     rows = "".join(
         f'<a href="{r["id"]}.html" data-keep="{r["id"]}.html"><span><span class="rn">{r["name"]}</span><br>'
         f'<span class="rc">{per_variant(lambda v: f"{len(items_for(r, v))} позиций")}</span></span>'
         f'<span class="rs">{per_variant(lambda v: rub(room_sum(r, v)))}</span></a>' for r in DATA["rooms"])
     body = (f'<header><div class="eyebrow">Шишкина · Финал 2 · {DATA["store"]}</div>'
             f'<h1>Мебель для квартиры</h1>'
-            f'<p class="lead">Выберите цветовой вариант — он сохранится на всех страницах. '
-            f'Дальше переключайтесь между комнатами сверху или в списке ниже.</p></header>'
-            f'<section><h2>Вариант</h2><div class="vcards">{cards}</div></section>'
+            f'<p class="lead">Вариант «Белый»: белая кухня и светло-серый диван. '
+            f'Подбор мебели по комнатам — ниже.</p></header>'
             f'<div class="total"><b>{per_variant(lambda v: rub(totals[v]))}</b>'
             f'<span>Все комнаты, без матраса, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
             f'<section><h2>Комнаты</h2><div class="rooms">{rows}</div></section>')
@@ -328,12 +274,12 @@ def index_page():
 def plans_page():
     figs = "".join(
         f'<figure class="plan"{"" if v == "all" else f" data-only=\"{v}\""}>'
-        f'<a href="planirovki/{f}.png" target="_blank" rel="noopener"><img src="planirovki/{f}.png" alt="{c}" loading="lazy"></a>'
+        f'<a href="planirovki/{f}.{"svg" if f in ("08-obmery", "10-rozetki") else "png"}" target="_blank" rel="noopener"><img src="planirovki/{f}.{"svg" if f in ("08-obmery", "10-rozetki") else "png"}" alt="{c}" loading="lazy"></a>'
         f'<figcaption>{c}{"" if v == "all" else f" · {TITLE[v]}"}</figcaption></figure>' for f, c, v in PLANS)
     body = ('<header><div class="eyebrow">Шишкина · Финал 2</div><h1>Планировки</h1>'
-            '<p class="lead">Листы выбранной планировки. Планы и решения показаны для выбранного варианта; '
+            '<p class="lead">Листы выбранной планировки «Белый»; '
             'клик по листу открывает его целиком.</p>'
-            '<div class="total"><a href="planirovki/planirovki.pdf" target="_blank" rel="noopener">Все листы одним PDF</a></div></header>'
+            '<p class="lead">Новые обмеры и отдельный план розеток — на листах ниже. Лист «Что замерить» — прежний контрольный список.</p></header>'
             f'<section><div class="plans">{figs}</div></section>')
     return page("Планировки · Шишкина", "planirovki", body)
 
@@ -342,7 +288,7 @@ def shots_page():
     body = ('<header><div class="eyebrow">Шишкина · Финал 2</div><h1>Визуализации</h1>'
             '<p class="lead">Картинки сделаны нейросетью по плану и подбору мебели. '
             'Пропорции приблизительные, цвета и размеры смотрите в планах и подборе. '
-            'Вариант «Белый» или «Шалфей» переключается сверху.</p></header>'
+            'Выбран вариант «Белый»: белая кухня и светло-серый диван.</p></header>'
             f'<section><h2>Кухня-гостиная</h2>{shots(["kg1", "kg2"])}</section>'
             f'<section><h2>Спальня</h2>{shots(["sp1", "sp2"])}</section>'
             f'<section><h2>Прихожая</h2>{shots(["pr"], 1)}</section>')
@@ -427,7 +373,8 @@ def main():
     (OUT / "render").mkdir()
     for f in {f for lst in SHOTS.values() for f, _, _ in lst}:
         shutil.copy(ROOT / "vizualizacii" / "render" / f, OUT / "render" / f)
-    shutil.copytree(ROOT / "planirovki", OUT / "planirovki", ignore=shutil.ignore_patterns("README.md"))
+    shutil.copytree(ROOT / "planirovki", OUT / "planirovki",
+                    ignore=shutil.ignore_patterns("README.md", "04.png", "05.png", "planirovki.pdf"))
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for p in used:
         shutil.copy(ROOT / p, OUT / p)

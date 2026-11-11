@@ -1,0 +1,209 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="2400" height="2180" viewBox="0 0 2400 2180" font-family="Arial, sans-serif">
+<rect x="0" y="0" width="2400" height="2180" fill="white" stroke="none" stroke-width="1"/>
+<rect x="35" y="25" width="2340" height="2130" fill="none" stroke="#20262a" stroke-width="1.5"/>
+<text x="80" y="82" font-size="34" fill="#20262a" text-anchor="start" font-weight="600">Развёртки стен · розетки и электрооборудование</text>
+<text x="80" y="120" font-size="20" fill="#697178" text-anchor="start" font-weight="400">Вид из комнаты на стену · размеры до края блока, высоты до низа · все размеры в мм</text>
+<rect x="1640" y="2054" width="735" height="101" fill="white" stroke="#20262a" stroke-width="1.3"/>
+<path d="M1640,2103 L2375,2103" fill="none" stroke="#20262a" stroke-width="1" stroke-dasharray=""/>
+<path d="M2220,2054 L2220,2155" fill="none" stroke="#20262a" stroke-width="1" stroke-dasharray=""/>
+<text x="1660" y="2086" font-size="23" fill="#20262a" text-anchor="start" font-weight="400">Шишкина · обмеры 03.11.2026</text>
+<text x="1660" y="2135" font-size="20" fill="#20262a" text-anchor="start" font-weight="400">Развёртки стен · розетки и электрооборудование</text>
+<text x="2297" y="2086" font-size="18" fill="#20262a" text-anchor="middle" font-weight="400">Лист</text>
+<text x="2297" y="2136" font-size="28" fill="#20262a" text-anchor="middle" font-weight="400">10</text>
+<text x="135" y="203" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">1 · Спальня — стена у кровати</text>
+<rect x="135" y="245" width="455.00000000000006" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M125,609.0 L600.0,609.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="188.2" y="581.0" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="193.1" cy="585.9" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="193.1" y="565.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р1</text>
+<rect x="567.6" y="581.0" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="572.5" cy="585.9" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="572.5" y="565.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р2</text>
+<text x="135" y="231" font-size="18" fill="#697178" text-anchor="start" font-weight="400">Оконная стена</text>
+<text x="590.0" y="231" font-size="18" fill="#697178" text-anchor="end" font-weight="400">К нише →</text>
+<path d="M135,612.0 L135,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M132,659.0 L138,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M188.2,593.8 L188.2,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M185.2,659.0 L191.2,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M130,656.0 L193.2,656.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="161.6" y="651.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">380</text>
+<path d="M188.2,593.8 L188.2,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M185.2,659.0 L191.2,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M567.6,593.8 L567.6,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M564.6,659.0 L570.6,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M183.2,656.0 L572.6,656.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="377.9" y="651.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">2710</text>
+<path d="M132,245 L88,245" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M90,248 L96,242" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M132,609.0 L88,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M90,612.0 L96,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M93,240 L93,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(88,427.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<path d="M191.2,590.8 L241.2,590.8" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M233.2,593.8 L239.2,587.8" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M191.2,609.0 L241.2,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M233.2,612.0 L239.2,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M236.2,585.8 L236.2,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(231.2,599.9) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">130</text>
+<text x="135" y="701.0" font-size="19" fill="#697178" text-anchor="start" font-weight="400">Р2: высота не замерена; показана условно.</text>
+<text x="925" y="203" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">2 · Спальня — рабочее место</text>
+<rect x="925" y="245" width="455.00000000000006" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M915,609.0 L1390.0,609.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="1136.4" y="579.6" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="1141.3000000000002" cy="584.5" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="1141.3000000000002" y="563.6" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р3</text>
+<text x="925" y="231" font-size="18" fill="#697178" text-anchor="start" font-weight="400">От оконной стены →</text>
+<path d="M925,612.0 L925,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M922,659.0 L928,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1136.4,592.4 L1136.4,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1133.4,659.0 L1139.4,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M920,656.0 L1141.4,656.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1030.7" y="651.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">1510</text>
+<path d="M1139.4,589.4 L1213.4,589.4" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1205.4,592.4 L1211.4,586.4" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1139.4,609.0 L1213.4,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1205.4,612.0 L1211.4,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1208.4,584.4 L1208.4,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1203.4,599.2) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">140</text>
+<path d="M922,245 L878,245" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M880,248 L886,242" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M922,609.0 L878,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M880,612.0 L886,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M883,240 L883,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(878,427.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<text x="1715" y="203" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">3 · Гостиная — стена напротив кухни</text>
+<rect x="1715" y="245" width="616.0000000000001" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M1705,609.0 L2341.0,609.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="1765.68" y="578.9000000000001" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="1770.5800000000002" cy="583.8000000000001" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="1770.5800000000002" y="562.9000000000001" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р4</text>
+<rect x="2020.2" y="580.3000000000001" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="2025.1000000000001" cy="585.2" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="2025.1000000000001" y="564.3000000000001" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р5</text>
+<text x="1715" y="231" font-size="18" fill="#697178" text-anchor="start" font-weight="400">От балконной стены →</text>
+<path d="M1715,612.0 L1715,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1712,659.0 L1718,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1765.68,591.7 L1765.68,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1762.68,659.0 L1768.68,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1710,656.0 L1770.68,656.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1740.3400000000001" y="651.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">362</text>
+<path d="M1765.68,591.7 L1765.68,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1762.68,659.0 L1768.68,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M2020.2,593.1 L2020.2,661.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M2017.2,659.0 L2023.2,653.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1760.68,656.0 L2025.2,656.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1892.94" y="651.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">1818</text>
+<path d="M1768.68,588.7 L1832.68,588.7" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1824.68,591.7 L1830.68,585.7" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1768.68,609.0 L1832.68,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1824.68,612.0 L1830.68,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1827.68,583.7 L1827.68,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1822.68,598.85) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">145</text>
+<path d="M2023.2,590.1 L2087.2,590.1" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M2079.2,593.1 L2085.2,587.1" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M2023.2,609.0 L2087.2,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M2079.2,612.0 L2085.2,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M2082.2,585.1 L2082.2,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(2077.2,599.55) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">135</text>
+<path d="M1712,245 L1668,245" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1670,248 L1676,242" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1712,609.0 L1668,609.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1670,612.0 L1676,606.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1673,240 L1673,614.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1668,427.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<text x="135" y="1008" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">4 · Гостиная — стена под телевизор</text>
+<rect x="135" y="1050" width="630.0000000000001" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M125,1414.0 L775.0000000000001,1414.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="583.0000000000001" y="1383.9" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<circle cx="587.9000000000001" cy="1388.8" r="2.3800000000000003" fill="none" stroke="#20262a"/>
+<text x="587.9000000000001" y="1367.9" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">Р6</text>
+<path d="M592.8000000000001,1396.7 L592.8000000000001,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M589.8000000000001,1464.0 L595.8000000000001,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M765.0000000000001,1417.0 L765.0000000000001,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M762.0000000000001,1464.0 L768.0000000000001,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M587.8000000000001,1461.0 L770.0000000000001,1461.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="678.9000000000001" y="1456.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">1230</text>
+<path d="M580.0000000000001,1393.7 L540.0000000000001,1393.7" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M542.0000000000001,1396.7 L548.0000000000001,1390.7" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M580.0000000000001,1414.0 L540.0000000000001,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M542.0000000000001,1417.0 L548.0000000000001,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M545.0000000000001,1388.7 L545.0000000000001,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(540.0000000000001,1403.85) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">145</text>
+<path d="M132,1050 L88,1050" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M90,1053 L96,1047" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M132,1414.0 L88,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M90,1417.0 L96,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M93,1045 L93,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(88,1232.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<text x="765.0000000000001" y="1036" font-size="18" fill="#697178" text-anchor="end" font-weight="400">Правая стена</text>
+<text x="970" y="1008" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">5 · Прихожая — выключатель</text>
+<rect x="970" y="1050" width="212.8" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M960,1414.0 L1192.8,1414.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="1160.4" y="1264.2" width="9.8" height="9.8" fill="white" stroke="#20262a" stroke-width="1.2"/>
+<text x="1165.3000000000002" y="1249.2" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400">В1</text>
+<text x="970" y="1036" font-size="18" fill="#697178" text-anchor="start" font-weight="400">От спальни →</text>
+<text x="1200.8" y="1081" font-size="18" fill="#697178" text-anchor="start" font-weight="400">Наличник</text>
+<text x="1200.8" y="1105" font-size="18" fill="#697178" text-anchor="start" font-weight="400">санузла</text>
+<path d="M970,1417.0 L970,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M967,1464.0 L973,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1160.4,1277.0 L1160.4,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1157.4,1464.0 L1163.4,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M965,1461.0 L1165.4,1461.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1065.2" y="1456.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">1360</text>
+<path d="M1157.4,1274.0 L1110.4,1274.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1112.4,1277.0 L1118.4,1271.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1157.4,1414.0 L1110.4,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1112.4,1417.0 L1118.4,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1115.4,1269.0 L1115.4,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1110.4,1344.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">1000</text>
+<path d="M967,1050 L923,1050" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M925,1053 L931,1047" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M967,1414.0 L923,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M925,1417.0 L931,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M928,1045 L928,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(923,1232.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<text x="1740" y="1008" font-size="24" fill="#20262a" text-anchor="start" font-weight="600">6 · Прихожая — щиток</text>
+<rect x="1740" y="1050" width="266.0" height="364.00000000000006" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<path d="M1730,1414.0 L2016.0,1414.0" fill="none" stroke="#20262a" stroke-width="2" stroke-dasharray=""/>
+<rect x="1808.04" y="1141.0" width="40.6" height="54.60000000000001" fill="white" stroke="#20262a" stroke-width="1.5"/>
+<text x="1828.34" y="1126.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400">Щ1</text>
+<path d="M1820.04,1168.3 L1836.6399999999999,1168.3" fill="none" stroke="#20262a" stroke-width="1" stroke-dasharray=""/>
+<path d="M1828.6399999999999,1162.3 L1836.6399999999999,1168.3" fill="none" stroke="#20262a" stroke-width="1" stroke-dasharray=""/>
+<path d="M1828.6399999999999,1174.3 L1836.6399999999999,1168.3" fill="none" stroke="#20262a" stroke-width="1" stroke-dasharray=""/>
+<path d="M1740,1417.0 L1740,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1737,1464.0 L1743,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1808.04,1198.6 L1808.04,1466.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1805.04,1464.0 L1811.04,1458.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1735,1461.0 L1813.04,1461.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1774.02" y="1456.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">486</text>
+<path d="M1808.04,1138.0 L1808.04,1088.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1805.04,1096.0 L1811.04,1090.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1848.6399999999999,1138.0 L1848.6399999999999,1088.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1845.6399999999999,1096.0 L1851.6399999999999,1090.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1803.04,1093.0 L1853.6399999999999,1093.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text x="1828.34" y="1088.0" font-size="20" fill="#20262a" text-anchor="middle" font-weight="400" paint-order="stroke" stroke="white" stroke-width="7" stroke-linejoin="round">290</text>
+<path d="M1851.6399999999999,1141.0 L1895.6399999999999,1141.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1887.6399999999999,1144.0 L1893.6399999999999,1138.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1851.6399999999999,1195.6 L1895.6399999999999,1195.6" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1887.6399999999999,1198.6 L1893.6399999999999,1192.6" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1890.6399999999999,1136.0 L1890.6399999999999,1200.6" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1885.6399999999999,1168.3) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">390</text>
+<path d="M1805.04,1195.6 L1765.04,1195.6" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1767.04,1198.6 L1773.04,1192.6" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1805.04,1414.0 L1765.04,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1767.04,1417.0 L1773.04,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1770.04,1190.6 L1770.04,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1765.04,1304.8) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">1560</text>
+<path d="M1737,1050 L1693,1050" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1695,1053 L1701,1047" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1737,1414.0 L1693,1414.0" fill="none" stroke="#697178" stroke-width="0.65" stroke-dasharray=""/>
+<path d="M1695,1417.0 L1701,1411.0" fill="none" stroke="#20262a" stroke-width="1.2" stroke-dasharray=""/>
+<path d="M1698,1045 L1698,1419.0" fill="none" stroke="#20262a" stroke-width="0.7" stroke-dasharray=""/>
+<text transform="translate(1693,1232.0) rotate(-90)" text-anchor="middle" font-size="20" fill="#20262a" paint-order="stroke" stroke="white" stroke-width="5">2600</text>
+<text x="1740" y="1506.0" font-size="18" fill="#697178" text-anchor="start" font-weight="400">Край со стороны коридора; дверца направо.</text>
+<text x="1740" y="1535.0" font-size="18" fill="#697178" text-anchor="start" font-weight="400">Исходный угол для 486 требует уточнения.</text>
+<text x="95" y="1950" font-size="21" fill="#20262a" text-anchor="start" font-weight="400">Р1–Р6 — существующие розетки; В1 — выключатель; Щ1 — ящик учёта.</text>
+<text x="95" y="1985" font-size="20" fill="#697178" text-anchor="start" font-weight="400">Размеры 2710 и 1818 — от начала одного блока до начала следующего. Ширина блоков показана условно.</text>
+<text x="95" y="2020" font-size="20" fill="#697178" text-anchor="start" font-weight="400">Для Р3–Р6 принят замер до края / низа, как в чате. Кухонные выводы и розетки в новый обмер не входили.</text>
+<text x="95" y="2055" font-size="20" fill="#697178" text-anchor="start" font-weight="400">Длины стен без общего размера служат основой развёртки; замеренные привязки подписаны на размерных линиях.</text>
+</svg>
