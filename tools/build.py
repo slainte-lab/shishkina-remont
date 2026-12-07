@@ -46,6 +46,7 @@ ROOM_SHOTS = {
 }
 
 EXTRA_CSS = """
+.item.purchased{border:2px solid #39965a;background:#39965a0c;border-radius:12px;padding:12px}.purchase-status{display:inline-block;color:#23743e;font-size:12px;font-weight:700;margin-left:8px}.purchase-progress{color:#23743e;font-weight:600}
 .topbar{position:sticky;top:0;z-index:5;margin:-32px calc(-1*max(16px,env(safe-area-inset-left,0px))) 0;padding:10px max(16px,env(safe-area-inset-left,0px));background:var(--bg);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1080px;width:100%;margin:0 auto;display:flex;flex-direction:column;gap:10px}
 .opts{grid-column:1/-1;margin-top:8px;border-top:1px dashed var(--line);padding-top:8px}
@@ -138,6 +139,10 @@ def items_for(room, v):
     return [i for i in room["items"] if i["variant"] in ("all", v)]
 
 
+def purchased_count(room, v):
+    return sum(bool(i.get("purchased")) for i in items_for(room, v))
+
+
 def room_sum(room, v):
     s = 0
     for i in items_for(room, v):
@@ -158,6 +163,9 @@ def link(p, main):
     q = f" × {p['qty']}" if p["qty"] > 1 else ""
     note = f'<span class="note">{html.escape(p["note"])}</span>' if p["note"] else ""
     cls = ' class="main"' if main else ""
+    if not p["url"]:
+        price = rub(p["price"]) if p["price"] else "Цена не указана"
+        return f'<div class="main"><span class="pname">{html.escape(p["name"])}{note}</span> <span class="price">{price}{q}</span></div>'
     return (f'<a{cls} href="{html.escape(p["url"])}" target="_blank" rel="noopener">'
             f'<span class="shop">Лемана</span><span class="pname">{html.escape(p["name"])}{note}</span>'
             f'<span class="price">{rub(p["price"])}{q}</span></a>')
@@ -232,7 +240,9 @@ def room_page(idx, room):
     for i in room["items"]:
         extras = "".join(link(e, False) for e in i["extras"])
         label = '<div class="alt-label">ещё / в комплект</div>' if i["extras"] else ""
-        rows += (f'<div class="item"{only(i)}>{photo(i["main"])}<div class="what"><h3>{html.escape(i["role"])}</h3>'
+        purchased = " purchased" if i.get("purchased") else ""
+        status = '<span class="purchase-status">✓ Куплено</span>' if purchased else ""
+        rows += (f'<div class="item{purchased}"{only(i)}>{photo(i["main"])}<div class="what"><h3>{html.escape(i["role"])}{status}</h3>'
                  f'<div class="size">{html.escape(i["size"])}</div><div class="why">{html.escape(i["why"])}</div></div>'
                  f'<div class="links">{link(i["main"], True)}{label}{extras}</div>'
                  f'{options_block(room["id"], i["role"])}</div>\n')
@@ -245,9 +255,11 @@ def room_page(idx, room):
               else '<a href="podbor.html" data-keep="podbor.html">Общая →</a>')
     total = per_variant(lambda v: f'<b>{rub(room_sum(room, v))}</b> '
                                   f'<span>{len(items_for(room, v))} позиций</span>')
+    count = sum(bool(i.get("purchased")) for i in room["items"])
+    progress = f'<p class="purchase-progress">Куплено: {count} из {len(room["items"])}</p>' if count else ""
     eyebrow = per_variant(lambda v: f"вариант «{TITLE[v]}»")
     body = (f'<header><div class="eyebrow">Шишкина · {eyebrow} · {room["name"]}</div>'
-            f'<h1>{room["name"]}</h1>'
+            f'<h1>{room["name"]}</h1>{progress}'
             f'<div class="total">{total}<span>Цены {DATA["store"]} на {DATA["prices_date"]}. В блоках «Где ещё искать»: Ozon, WB, Hoff, Avito на 02.11.2026, цены ориентировочные, цвет и размер сверять по карточке.</span></div></header>'
             f'<section><h2>Визуализации</h2>{shots(ROOM_SHOTS[room["id"]], 1 if len(ROOM_SHOTS[room["id"]]) == 1 else 2)}</section>'
             f'<section><div class="list">{rows}</div></section>'
@@ -259,7 +271,7 @@ def index_page():
     totals = {v: sum(room_sum(r, v) for r in DATA["rooms"]) for v in VARIANTS}
     rows = "".join(
         f'<a href="{r["id"]}.html" data-keep="{r["id"]}.html"><span><span class="rn">{r["name"]}</span><br>'
-        f'<span class="rc">{per_variant(lambda v: f"{len(items_for(r, v))} позиций")}</span></span>'
+        f'<span class="rc">{per_variant(lambda v: f"{len(items_for(r, v))} позиций · куплено {purchased_count(r, v)}")}</span></span>'
         f'<span class="rs">{per_variant(lambda v: rub(room_sum(r, v)))}</span></a>' for r in DATA["rooms"])
     body = (f'<header><div class="eyebrow">Шишкина · Финал 2 · {DATA["store"]}</div>'
             f'<h1>Мебель для квартиры</h1>'

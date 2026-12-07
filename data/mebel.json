@@ -120,7 +120,8 @@
             "note": "на фото зелёный цвет модели",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Холодильник",
@@ -128,16 +129,17 @@
           "why": "Отдельностоящий, встаёт у окна в линию с гарнитуром.",
           "variant": "all",
           "main": {
-            "name": "Холодильник Maunfeld MFF144SFW 54×144 см, белый",
-            "price": 34612,
+            "name": "Weissgauff WRK 1760",
+            "price": 24000,
             "qty": 1,
-            "url": "https://izhevsk.lemanapro.ru/product/otdelnostoyashchiy-holodilnik-maunfeld-mff144sfw-54x144-sm-cvet-belyy-90053834/",
-            "art": "90053834",
-            "photo": "img/90053834.jpg",
-            "note": "",
+            "url": "",
+            "art": "",
+            "photo": null,
+            "note": "Фактическая цена заказа",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Варочная панель",
@@ -154,7 +156,8 @@
             "note": "",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Духовой шкаф",
@@ -162,16 +165,17 @@
           "why": "Под варочной панелью.",
           "variant": "all",
           "main": {
-            "name": "Духовой шкаф Homsair OES604BK, чёрный",
-            "price": 14990,
+            "name": "Comfee CBO711AGB",
+            "price": 15989,
             "qty": 1,
-            "url": "https://izhevsk.lemanapro.ru/product/elektricheskiy-vstraivaemyy-duhovoy-shkaf-homsair-oes604bk-595x59x525-sm-cvet-chernyy-seryy-91577322/",
-            "art": "91577322",
-            "photo": "img/91577322.jpg",
-            "note": "",
+            "url": "",
+            "art": "",
+            "photo": null,
+            "note": "Цена из подбора, фактическая не подтверждена",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Мойка",
@@ -188,7 +192,8 @@
             "note": "",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Смеситель",
@@ -205,7 +210,8 @@
             "note": "",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Подсветка под шкафами",
@@ -220,6 +226,25 @@
             "art": "92228791",
             "photo": "img/92228791.jpg",
             "note": "",
+            "role": "main"
+          },
+          "extras": [],
+          "purchased": true
+        },
+        {
+          "role": "Вытяжка",
+          "size": "",
+          "why": "Модель и цена покупки пока не указаны.",
+          "variant": "all",
+          "purchased": true,
+          "main": {
+            "name": "Вытяжка (модель не указана)",
+            "price": 0,
+            "qty": 1,
+            "url": "",
+            "art": "",
+            "photo": null,
+            "note": "Цена не указана",
             "role": "main"
           },
           "extras": []
