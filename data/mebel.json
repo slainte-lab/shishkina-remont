@@ -7,7 +7,7 @@
   "other_purchases": [
     {
       "role": "Стиральная машина",
-      "price": null,
+      "price": 21000,
       "purchased": true
     }
   ],
@@ -257,6 +257,42 @@
             "role": "main"
           },
           "extras": []
+        },
+        {
+          "role": "Чайник",
+          "size": "",
+          "why": "",
+          "variant": "all",
+          "purchased": false,
+          "main": {
+            "name": "Чайник",
+            "price": 0,
+            "qty": 1,
+            "url": "",
+            "art": "",
+            "photo": null,
+            "note": "",
+            "role": "main"
+          },
+          "extras": []
+        },
+        {
+          "role": "Микроволновая печь",
+          "size": "",
+          "why": "",
+          "variant": "all",
+          "purchased": false,
+          "main": {
+            "name": "Микроволновая печь",
+            "price": 0,
+            "qty": 1,
+            "url": "",
+            "art": "",
+            "photo": null,
+            "note": "",
+            "role": "main"
+          },
+          "extras": []
         }
       ]
     },
@@ -372,23 +408,6 @@
             "url": "https://izhevsk.lemanapro.ru/product/tumba-pod-televizor-lion-150x20x30-sm-ldsp-cvet-dub-komano-89428008/",
             "art": "89428008",
             "photo": "img/89428008.jpg",
-            "note": "",
-            "role": "main"
-          },
-          "extras": []
-        },
-        {
-          "role": "Кронштейн ТВ",
-          "size": "до 55″",
-          "why": "Центр экрана на 100–110 см.",
-          "variant": "all",
-          "main": {
-            "name": "Кронштейн Kromax Optima-414, 20–55″",
-            "price": 2790,
-            "qty": 1,
-            "url": "https://izhevsk.lemanapro.ru/product/kronshteyn-dlya-tv-kromax-optima-414-91260581/",
-            "art": "91260581",
-            "photo": "img/91260581.jpg",
             "note": "",
             "role": "main"
           },
@@ -582,6 +601,24 @@
             "url": "https://izhevsk.lemanapro.ru/product/krovat-rafael-160x200-sm-podemnyy-mehanizm-cvet-krem-98301243/",
             "art": "98301243",
             "photo": "img/98301243.jpg",
+            "note": "",
+            "role": "main"
+          },
+          "extras": []
+        },
+        {
+          "role": "Матрас",
+          "size": "",
+          "why": "",
+          "variant": "all",
+          "purchased": false,
+          "main": {
+            "name": "Матрас",
+            "price": 18000,
+            "qty": 1,
+            "url": "",
+            "art": "",
+            "photo": null,
             "note": "",
             "role": "main"
           },

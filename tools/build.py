@@ -200,6 +200,8 @@ def options_block(room_id, role):
 
 
 def photo(p):
+    if not p["photo"] and not p["url"]:
+        return '<div class="photo noimg"><span>Нет фото</span></div>'
     if not p["photo"]:
         return '<div class="photo noimg"><span>фото<br>по ссылке</span></div>'
     return f'<div class="photo"><img src="{p["photo"]}" alt="" loading="lazy"></div>'
@@ -273,6 +275,10 @@ def index_page():
     totals = {v: sum(room_sum(r, v) for r in DATA["rooms"]) + other_total for v in VARIANTS}
     items = [i for r in DATA["rooms"] for i in items_for(r, "belyj")] + other
     count = sum(bool(i.get("purchased")) for i in items)
+    paid = sum(room_sum(dict(r, items=[i for i in r["items"] if i.get("purchased")]), "belyj")
+               for r in DATA["rooms"]) + sum(i["price"] or 0 for i in other if i.get("purchased"))
+    missing = ", ".join(html.escape(i["role"].lower()) for i in items if not i.get("main", i)["price"])
+    missing_note = f'<p>Без цены — {missing}.</p>' if missing else ""
     extra_rows = ""
     for i in other:
         status = '<span class="purchase-status">✓ Куплено</span>' if i.get("purchased") else ""
@@ -286,10 +292,11 @@ def index_page():
     body = (f'<header><div class="eyebrow">Шишкина · Финал 2 · {DATA["store"]}</div>'
             f'<h1>Мебель для квартиры</h1>'
             f'<p class="purchase-progress">Куплено: {count} из {len(items)} · Осталось: {len(items) - count}</p>'
+            f'<p>Куплено на {rub(paid)} · Осталось на {rub(totals["belyj"] - paid)}</p>{missing_note}'
             f'<p class="lead">Вариант «Белый»: белая кухня и светло-серый диван. '
             f'Подбор мебели по комнатам — ниже.</p></header>'
             f'<div class="total"><b>{per_variant(lambda v: rub(totals[v]))}</b>'
-            f'<span>Без позиций с неизвестной ценой, матраса, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
+            f'<span>Без позиций с неизвестной ценой, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
             f'<section><h2>Комнаты</h2><div class="rooms">{rows}</div></section>{extra_section}')
     return page("Мебель · Шишкина", "podbor", body)
 
@@ -401,7 +408,7 @@ def main():
     (OUT / ".nojekyll").write_text("", encoding="utf-8")
     for p in used:
         shutil.copy(ROOT / p, OUT / p)
-    print({v: sum(room_sum(r, v) for r in DATA["rooms"]) for v in VARIANTS}, len(used), "фото")
+    print({v: sum(room_sum(r, v) for r in DATA["rooms"]) + sum(i["price"] or 0 for i in DATA.get("other_purchases", [])) for v in VARIANTS}, len(used), "фото")
 
 
 if __name__ == "__main__":
