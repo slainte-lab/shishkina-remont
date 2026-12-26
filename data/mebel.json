@@ -4,6 +4,13 @@
   "variants": {
     "belyj": "Белый · белая кухня + светло-серый диван"
   },
+  "other_purchases": [
+    {
+      "role": "Стиральная машина",
+      "price": null,
+      "purchased": true
+    }
+  ],
   "rooms": [
     {
       "id": "prihozhaya",

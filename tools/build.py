@@ -268,18 +268,29 @@ def room_page(idx, room):
 
 
 def index_page():
-    totals = {v: sum(room_sum(r, v) for r in DATA["rooms"]) for v in VARIANTS}
+    other = DATA.get("other_purchases", [])
+    other_total = sum(i["price"] or 0 for i in other)
+    totals = {v: sum(room_sum(r, v) for r in DATA["rooms"]) + other_total for v in VARIANTS}
+    items = [i for r in DATA["rooms"] for i in items_for(r, "belyj")] + other
+    count = sum(bool(i.get("purchased")) for i in items)
+    extra_rows = ""
+    for i in other:
+        status = '<span class="purchase-status">✓ Куплено</span>' if i.get("purchased") else ""
+        price = rub(i["price"]) if i["price"] is not None else "Цена не указана"
+        extra_rows += f'<p><strong>{html.escape(i["role"])}</strong>{status}<br>{price}</p>'
+    extra_section = f'<section><h2>Другие покупки</h2>{extra_rows}</section>' if other else ""
     rows = "".join(
         f'<a href="{r["id"]}.html" data-keep="{r["id"]}.html"><span><span class="rn">{r["name"]}</span><br>'
         f'<span class="rc">{per_variant(lambda v: f"{len(items_for(r, v))} позиций · куплено {purchased_count(r, v)}")}</span></span>'
         f'<span class="rs">{per_variant(lambda v: rub(room_sum(r, v)))}</span></a>' for r in DATA["rooms"])
     body = (f'<header><div class="eyebrow">Шишкина · Финал 2 · {DATA["store"]}</div>'
             f'<h1>Мебель для квартиры</h1>'
+            f'<p class="purchase-progress">Куплено: {count} из {len(items)} · Осталось: {len(items) - count}</p>'
             f'<p class="lead">Вариант «Белый»: белая кухня и светло-серый диван. '
             f'Подбор мебели по комнатам — ниже.</p></header>'
             f'<div class="total"><b>{per_variant(lambda v: rub(totals[v]))}</b>'
-            f'<span>Все комнаты, без матраса, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
-            f'<section><h2>Комнаты</h2><div class="rooms">{rows}</div></section>')
+            f'<span>Без позиций с неизвестной ценой, матраса, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
+            f'<section><h2>Комнаты</h2><div class="rooms">{rows}</div></section>{extra_section}')
     return page("Мебель · Шишкина", "podbor", body)
 
 
