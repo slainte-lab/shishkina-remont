@@ -163,6 +163,8 @@ def link(p, main):
     q = f" × {p['qty']}" if p["qty"] > 1 else ""
     note = f'<span class="note">{html.escape(p["note"])}</span>' if p["note"] else ""
     cls = ' class="main"' if main else ""
+    if p.get("included_in"):
+        return f'<div class="main"><span class="price">В комплекте «{html.escape(p["included_in"])}»</span></div>'
     if not p["url"]:
         price = rub(p["price"]) if p["price"] else "Цена не указана"
         return f'<div class="main"><span class="pname">{html.escape(p["name"])}{note}</span> <span class="price">{price}{q}</span></div>'
@@ -277,7 +279,7 @@ def index_page():
     count = sum(bool(i.get("purchased")) for i in items)
     paid = sum(room_sum(dict(r, items=[i for i in r["items"] if i.get("purchased")]), "belyj")
                for r in DATA["rooms"]) + sum(i["price"] or 0 for i in other if i.get("purchased"))
-    missing = ", ".join(html.escape(i["role"].lower()) for i in items if not i.get("main", i)["price"])
+    missing = ", ".join(html.escape(i["role"].lower()) for i in items if not i.get("main", i)["price"] and not i.get("main", i).get("included_in"))
     missing_note = f'<p>Без цены — {missing}.</p>' if missing else ""
     extra_rows = ""
     for i in other:

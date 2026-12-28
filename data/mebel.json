@@ -592,35 +592,37 @@
         {
           "role": "Кровать",
           "size": "160×200, мягкое изголовье",
-          "why": "С подъёмным механизмом. Матрас — отдельно.",
+          "why": "Кровать и матрас куплены вместе за 46 500 ₽.",
           "variant": "all",
           "main": {
             "name": "Кровать «Рафаэль» 160×200 см, подъёмный механизм, крем",
-            "price": 31166,
+            "price": 46500,
             "qty": 1,
             "url": "https://izhevsk.lemanapro.ru/product/krovat-rafael-160x200-sm-podemnyy-mehanizm-cvet-krem-98301243/",
             "art": "98301243",
             "photo": "img/98301243.jpg",
-            "note": "",
+            "note": "Цена за комплект с матрасом",
             "role": "main"
           },
-          "extras": []
+          "extras": [],
+          "purchased": true
         },
         {
           "role": "Матрас",
           "size": "",
-          "why": "",
+          "why": "Куплен вместе с кроватью.",
           "variant": "all",
-          "purchased": false,
+          "purchased": true,
           "main": {
             "name": "Матрас",
-            "price": 18000,
+            "price": 0,
             "qty": 1,
             "url": "",
             "art": "",
             "photo": null,
             "note": "",
-            "role": "main"
+            "role": "main",
+            "included_in": "Кровать"
           },
           "extras": []
         },
