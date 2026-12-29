@@ -33,8 +33,8 @@ PLANS = [
 ]
 # Визуализации: (файл в vizualizacii/render, подпись, вариант: all | belyj)
 SHOTS = {
-    "kg1": [("belyj-1-vhod-okno.webp", "От входа на окно", "belyj")],
-    "kg2": [("belyj-2-okno-tv.webp", "От окна на ТВ", "belyj")],
+    "kg1": [("sonoma-bez-pufa-okno.png", "От входа на окно", "belyj")],
+    "kg2": [("sonoma-bez-pufa-tv.png", "От окна на ТВ", "belyj")],
     "sp1": [("spalnya-1-okno.webp", "Спальня: вид на окно и рабочее место", "all")],
     "sp2": [("spalnya-2-shkaf-dver.webp", "Спальня: шкаф-купе и дверь", "all")],
     "pr": [("prihozhaya.webp", "Прихожая от спальни к входной двери", "all")],
@@ -295,7 +295,7 @@ def index_page():
             f'<h1>Мебель для квартиры</h1>'
             f'<p class="purchase-progress">Куплено: {count} из {len(items)} · Осталось: {len(items) - count}</p>'
             f'<p>Куплено на {rub(paid)} · Осталось на {rub(totals["belyj"] - paid)}</p>{missing_note}'
-            f'<p class="lead">Вариант «Белый»: белая кухня и светло-серый диван. '
+            f'<p class="lead">Вариант «Белый»: белая кухня и светло-бежевый диван. '
             f'Подбор мебели по комнатам — ниже.</p></header>'
             f'<div class="total"><b>{per_variant(lambda v: rub(totals[v]))}</b>'
             f'<span>Без позиций с неизвестной ценой, ТВ, монтажа кухни, столешницы и блока питания подсветки.</span></div>'
@@ -320,7 +320,7 @@ def shots_page():
     body = ('<header><div class="eyebrow">Шишкина · Финал 2</div><h1>Визуализации</h1>'
             '<p class="lead">Картинки сделаны нейросетью по плану и подбору мебели. '
             'Пропорции приблизительные, цвета и размеры смотрите в планах и подборе. '
-            'Выбран вариант «Белый»: белая кухня и светло-серый диван.</p></header>'
+            'Выбран вариант «Белый»: белая кухня и светло-бежевый диван.</p></header>'
             f'<section><h2>Кухня-гостиная</h2>{shots(["kg1", "kg2"])}</section>'
             f'<section><h2>Спальня</h2>{shots(["sp1", "sp2"])}</section>'
             f'<section><h2>Прихожая</h2>{shots(["pr"], 1)}</section>')
